@@ -1,0 +1,30 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Cadillacs and Dinosaurs",
+  "system": "Arcade",
+  "type": "recomp",
+  "project": "Cadillacs and Dinosaurs Build Kit",
+  "status": "in-progress",
+  "targets": [
+    "Windows"
+  ],
+  "original": {
+    "region": "World",
+    "revision": "930201"
+  },
+  "toolchain": "CPS2Recomp",
+  "approach": "Build kit that translates the arcade program to native C++ with CPS2Recomp and applies widescreen scenery patches.",
+  "maintainers": [
+    {
+      "name": "Cyberbonzo",
+      "link": "https://github.com/Cyberbonzo"
+    }
+  ],
+  "links": [
+    {
+      "label": "cps2recomp",
+      "url": "https://github.com/tmcleroy/cps2recomp"
+    }
+  ],
+  "notes": "Requires the dino World 930201 set. Tested on Windows and on Bazzite with Proton. A reported exit during gameplay remains unresolved."
+}
