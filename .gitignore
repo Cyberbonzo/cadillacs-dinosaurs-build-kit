@@ -2,6 +2,7 @@
 /*
 !/.gitignore
 !/.gitattributes
+!/.recomp.json
 !/VERSION
 !/LICENSE
 !/README.md

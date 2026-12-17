@@ -13,7 +13,7 @@ ALLOWED = {
     'CHANGELOG.md', 'build.py', 'sources.lock.json', 'rom-manifest.json',
     'publish-manifest.json', 'patches/port.patch', 'scripts/audit_public.py',
     'scripts/run-bazzite.sh', 'tests/test_kit.py', '.github/workflows/audit.yml',
-    'README.pt-BR.md', 'CONTRIBUTING.md',
+    'README.pt-BR.md', 'CONTRIBUTING.md', '.recomp.json',
 }
 SECRET = re.compile(rb'(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY-----)')
 PERSONAL = re.compile(rb'(?:[CD]:[\\/]Users[\\/]|192\.168\.\d+\.\d+|[\w.+-]+@(?:gmail|hotmail|outlook)\.com)', re.I)
